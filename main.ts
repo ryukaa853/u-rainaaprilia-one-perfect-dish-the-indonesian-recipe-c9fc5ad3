@@ -32,7 +32,7 @@ function checkText(text: string): void {
     throw new Error('text must not be blank or whitespace-only');
   }
   if (text.startsWith(' ') || text.endsWith(' ') || text.endsWith('\n')) {
-    throw new Error('text must not start or end with whitespace');
+    throw new Error('text must not start or end with whitespace (a trailing newline counts as ending whitespace)');
   }
   if (text.includes('\t') || text.includes('  ')) {
     throw new Error('text must not contain tabs or double spaces');
